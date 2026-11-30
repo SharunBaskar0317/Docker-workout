@@ -1,0 +1,21 @@
+# Node.js
+node_modules/
+npm-debug.log*
+package-lock.json.backup
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Docker
+*.log
