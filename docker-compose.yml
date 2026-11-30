@@ -1,17 +1,16 @@
 services:
-
   frontend:
-    build: ./frontend
+    image: sharunbaskar0317/docker-workout-frontend:latest
     container_name: frontend-container
     ports:
       - "3000:3000"
     environment:
-      BACKEND_URL: http://backend:5000
+      - BACKEND_URL=http://backend:5000
     depends_on:
       - backend
 
   backend:
-    build: ./backend
+    image: sharunbaskar0317/docker-workout-backend:latest
     container_name: backend-container
     ports:
       - "5001:5000"
